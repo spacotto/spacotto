@@ -52,5 +52,5 @@ Milestone 6 | ────────── ⋆⋅☆⋅⋆ ──────�
 | | [Darkly](https://github.com/42-Projects-LH/darkly) | ???/100
 | | [Hypertube](https://github.com/42-Projects-Nadoho/hypertube) | ???/100
 | | [Red Tetris](https://github.com/42-Projects-Nadoho/red-tetris) | 125/100
-| | [Tokenizer](https://github.com/spacotto/Tokenizer) | ???/100
+| | [Tokenizer](https://github.com/spacotto/Tokenizer) | 120/100
 | | [TokenizeArt](https://github.com/spacotto/TokenizeArt) | ???/100
